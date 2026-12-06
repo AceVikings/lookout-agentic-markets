@@ -43,6 +43,9 @@ The public market preview reads Hedera Mainnet independently of the testnet exec
 
 The demo opens `research.acevikings.lookout.eth` in the ENS App and shows its public records. The four successful Sepolia writes were the [initial resolver records](https://eth-sepolia.blockscout.com/tx/0x3967657a411e87b411de6a8170ef74f282fa58d546eeffa5b21d8ea309121e0c), [ERC-8004 link](https://eth-sepolia.blockscout.com/tx/0xfd19eef887ec8e50b3ce47bbdd71498130ebd651927eb6403904596189def555), [signed Hedera account link](https://eth-sepolia.blockscout.com/tx/0xfc4a18b9cdcbc15dca4b4a5329aa78df6c4f259331a364c1bfc4f388e94132ff), and [native HBAR payment preference](https://eth-sepolia.blockscout.com/tx/0x597bc1dcff0aed8d5634128deaf3b11d6b6b7a646c90fdb31a40df16817c9ab2). The final recorded checkout proved that preference with a [0.01 HBAR settlement and agent decision](evidence/hedera-demo-consultation.json).
 
+The owner also granted and revoked an Enhanced Access Control permission for the `agent-context` record on the same Sepolia resolver. Both transactions succeeded. The grant calldata identifies only the context setter, and the revoke calldata removes that record’s text role from the same delegate. [Grant receipt](https://eth-sepolia.blockscout.com/tx/0xbb580f79e84f52c5f8dc12a38643727d0a65af7c8e8b77ba01e7801f6d0edb25) · [Revoke receipt](https://eth-sepolia.blockscout.com/tx/0x09dafe2b3f6df2ccd6a38c778998bd6e871994fbee217ddd854f7cc2ccb13e7e)
+
+
 
 | Check | Evidence |
 | --- | --- |
