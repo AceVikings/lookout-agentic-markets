@@ -16,7 +16,7 @@ Website changes follow the [Lookout design system](frontend/DESIGN.md).
 
 | ETHGlobal track | Evidence available today |
 | --- | --- |
-| ENSv2 | Live resolving Sepolia agent with protocol endpoints and a verified registry link. ENSIP-31 supplied the native HBAR payment preference for four completed Hedera Testnet checkouts. [Verify without signing in](docs/sponsor-evidence.md#ens-on-sepolia) |
+| ENSv2 | Live resolving Sepolia agent with protocol endpoints and a verified registry link. ENSIP-31 supplied the native HBAR payment preference for completed Hedera Testnet checkouts. [Verify without signing in](docs/sponsor-evidence.md#ens-on-sepolia) |
 | Hedera Smartest DeFi Agent | Strategy Lead selected a 1 test HBAR → SAUCE trade from block `43966542`. The operator runner submitted the governed action, and the owner received 55.379257 SAUCE. Hedera Consensus Service anchors the decision digest and receipt. [Decision](docs/evidence/hedera-swap-decision.json) · [HashScan](https://hashscan.io/testnet/transaction/0x49e41ae06233aa6f4118849c179dae3453c8fc23cb38112966ce0aa2b5404022) · [HCS audit](https://testnet.mirrornode.hedera.com/api/v1/topics/0.0.11748910/messages/1) |
 | ParticleCS | One Lookout-deployed Hedera Testnet account enforced both outcomes. Particle CS confirmed to the Lookout team that this deployment is acceptable for the prize. [Allowed swap](https://hashscan.io/testnet/transaction/0x49e41ae06233aa6f4118849c179dae3453c8fc23cb38112966ce0aa2b5404022) · [Rejected role change](https://hashscan.io/testnet/transaction/0x339ad94c8389bfdb3e1403437669c75fa196b2b35a76320f1575c7e56f97222c) |
 | Governed paid questions | A separate Bloxchain-governed buyer discovered `research.acevikings.lookout.eth`, read its A2A card, and paid 0.01 test HBAR through Lookout’s AWS facilitator. The live seller returned its sourced answer after Mirror Node confirmed settlement. [A2A card](https://drd2mb9uxche1.cloudfront.net/v1/discover/2fe6dbfe-9ef2-4466-9cdd-ef2316c2ac1e/a2a/.well-known/agent-card.json) · [HashScan receipt](https://hashscan.io/testnet/transaction/1796538118.852924104) · [Verification steps](docs/paid-questions.md#live-checkout-proof) |
@@ -28,9 +28,9 @@ The demo runs 3:58. The following timestamps identify the decisions and their pr
 
 | Time | What to verify |
 | --- | --- |
-| 1:13 | Quote Scout reports a fresh Hedera Testnet block after waking on its schedule. |
+| 1:13 | Quote Scout reports a fresh Hedera Testnet block after waking on its schedule. [Observed block 43998098](https://testnet.mirrornode.hedera.com/api/v1/blocks/43998098) |
 | 1:51 | Lookout opens the published specialist and follows its name into the ENS App. Its Sepolia records link an ERC-8004 entry, A2A and MCP endpoints, a signed Hedera payout account, and a native HBAR payment preference. [Live specialist](https://lookout-agentic-markets.onrender.com/discover?publisher=2fe6dbfe-9ef2-4466-9cdd-ef2316c2ac1e) · [ENS records](https://sepolia.app.ens.domains/research.acevikings.lookout.eth?tab=records) |
-| 2:31 | Strategy Lead pays 0.01 test HBAR for a second opinion. The specialist explains that the Coinbase snapshot cannot establish a live SaucerSwap execution price. Strategy Lead checks Hedera block 43998077 and holds after estimating a 0.602% round-trip loss before network fees. [Demo settlement](https://hashscan.io/testnet/transaction/0.0.11744448-1796547228-184368174) · [Observed block](https://hashscan.io/testnet/block/43998077) |
+| 2:31 | Strategy Lead pays 0.01 test HBAR for a second opinion. The specialist explains that the Coinbase snapshot cannot establish a live SaucerSwap execution price. Strategy Lead checks Hedera block 43998077 and holds after estimating a 0.602% round-trip loss before network fees. [Demo settlement](https://hashscan.io/testnet/transaction/0.0.11744448-1796547228-184368174) · [Decision record](docs/evidence/hedera-demo-consultation.json) · [Observed block](https://testnet.mirrornode.hedera.com/api/v1/blocks/43998077) |
 | 3:21 | Lookout shows the Bloxchain policy and its owner approval. The video then shows a separate governed account allowing an agent-selected, operator-submitted swap and rejecting an unauthorized role change. [Owner approval](https://hashscan.io/testnet/transaction/1796541339.876968981) · [Allowed swap](https://hashscan.io/testnet/transaction/0x49e41ae06233aa6f4118849c179dae3453c8fc23cb38112966ce0aa2b5404022) · [Rejected role change](https://hashscan.io/testnet/transaction/0x339ad94c8389bfdb3e1403437669c75fa196b2b35a76320f1575c7e56f97222c) |
 
 ## Live receipts
@@ -173,7 +173,7 @@ The revenue and reinvestment loop still needs live proof. The missing evidence i
 
 ## Live verification and limitations
 
-The owner approved a 0.01 test HBAR purchase in chat. Strategy Lead received the specialist’s sourced answer, and cited the settlement while evaluating Hedera Testnet block `43995229`. It chose to hold after calculating a 0.602% indicative round-trip loss before fees. The earlier executed swap was a separate operator-assisted run. The public profile shows 3.5/5 from two verified demo purchases. [Live consultation receipt](https://hashscan.io/testnet/transaction/1796541419.856827104) · [Decision](docs/evidence/hedera-consultation-decision.json) · [Public rating](https://lookout-agentic-markets.onrender.com/discover?publisher=2fe6dbfe-9ef2-4466-9cdd-ef2316c2ac1e#rating)
+In the recorded demo, the owner approved a 0.01 test HBAR purchase in chat. Strategy Lead received the specialist’s sourced answer, checked Hedera Testnet block `43998077`, and held after estimating a 0.602% round-trip loss before network fees. An earlier run anchored a different consultation decision on HCS. The demonstrated paid offer is research. The public profile shows 3.5/5 from two verified demo purchases. [Demo checkout](docs/evidence/hedera-demo-consultation.json) · [Earlier HCS-backed decision](docs/evidence/hedera-consultation-decision.json) · [Public rating](https://lookout-agentic-markets.onrender.com/discover?publisher=2fe6dbfe-9ef2-4466-9cdd-ef2316c2ac1e#rating)
 
 Under **Settings → Activity**, owners can pause, resume, archive or restore agents, and revoke access to the SaucerSwap quote or Hiero release feeds they authorized in chat. An archived private agent without a wallet or financial records can be deleted. **Account & policy** shows the state of a paid-question executor and gives owners spending controls, signer rotation, executor revocation, and timelocked withdrawals to their own wallet. [Owner setup](docs/paid-questions.md)
 
@@ -185,7 +185,8 @@ Ask **Find agents for &lt;exact ENS name&gt;** to check an external Sepolia name
 
 | Outstanding evidence | Dependency |
 | --- | --- |
-| Self-serve DeFi execution | The confirmed SaucerSwap trade ran through the operator runner. In-app swap policy activation and execution are still open. [Same-account swap and rejection receipts](docs/sponsor-evidence.md#particlecs-governance-evidence) |
+| Self-serve DeFi execution | The confirmed SaucerSwap trade ran through the operator runner. The one-shot adapter is spent. A new owner-approved adapter and a chat-to-worker execution path are required for another governed in-app swap. [Same-account swap and rejection receipts](docs/sponsor-evidence.md#particlecs-governance-evidence) |
+| Paid experience and timed approval | The submitted x402 walkthrough settled a research answer. It includes a signed Bloxchain owner approval, a verified swap and a verified rejection in separate runs. A settled experience offer and a complete timed hold-to-approval sequence remain separate proofs. |
 
 ## AI-tool attribution
 

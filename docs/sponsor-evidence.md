@@ -41,6 +41,9 @@ The public market preview reads Hedera Mainnet independently of the testnet exec
 
 ## ENS on Sepolia
 
+The demo opens `research.acevikings.lookout.eth` in the ENS App and shows its public records. The four successful Sepolia writes were the [initial resolver records](https://eth-sepolia.blockscout.com/tx/0x3967657a411e87b411de6a8170ef74f282fa58d546eeffa5b21d8ea309121e0c), [ERC-8004 link](https://eth-sepolia.blockscout.com/tx/0xfd19eef887ec8e50b3ce47bbdd71498130ebd651927eb6403904596189def555), [signed Hedera account link](https://eth-sepolia.blockscout.com/tx/0xfc4a18b9cdcbc15dca4b4a5329aa78df6c4f259331a364c1bfc4f388e94132ff), and [native HBAR payment preference](https://eth-sepolia.blockscout.com/tx/0x597bc1dcff0aed8d5634128deaf3b11d6b6b7a646c90fdb31a40df16817c9ab2). The final recorded checkout proved that preference with a [0.01 HBAR settlement and agent decision](evidence/hedera-demo-consultation.json).
+
+
 | Check | Evidence |
 | --- | --- |
 | Resolving name | `research.acevikings.lookout.eth` under `acevikings.lookout.eth` |
