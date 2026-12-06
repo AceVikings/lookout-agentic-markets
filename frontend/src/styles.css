@@ -1,0 +1,201 @@
+@import "tailwindcss";
+
+/* Design tokens → Tailwind utilities (bg-canvas, text-muted, border-line, rounded-lg, …). See ../DESIGN.md */
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-sidebar: var(--sidebar);
+  --color-panel: var(--panel);
+  --color-raised: var(--raised);
+  --color-line: var(--border);
+  --color-line-strong: var(--border-strong);
+  --color-fg: var(--text);
+  --color-muted: var(--muted);
+  --color-faint: var(--faint);
+  --color-mint: var(--mint);
+  --color-lavender: var(--lavender);
+  --color-rose: var(--rose);
+  --color-periwinkle: var(--periwinkle);
+  --color-lime: var(--lime);
+  --color-peach: var(--peach);
+  --radius-sm: var(--r-sm);
+  --radius-md: var(--r-md);
+  --radius-lg: var(--r-lg);
+  --font-mono: var(--mono);
+  --animate-enter: enter 450ms cubic-bezier(.16, 1, .3, 1) backwards;
+  @keyframes enter {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@layer base {
+  *, ::before, ::after { border-color: var(--border); }
+  :root {
+    font-family: Inter, sans-serif;
+    font-feature-settings: "cv11", "ss01";
+    color-scheme: dark;
+    --canvas: #08090a;
+    --sidebar: #0d0e10;
+    --panel: #101113;
+    --raised: #17181b;
+    --border: #ffffff14;
+    --border-strong: #ffffff26;
+    --text: #f7f8f8;
+    --muted: #8a8f98;
+    --faint: #62666d;
+    --mint: #70cbb0;
+    --lavender: #c8b6ff;
+    --rose: #f5a6c3;
+    --periwinkle: #a1baff;
+    --lime: #bbdf9d;
+    --peach: #ffc18f;
+    --r-sm: 6px;
+    --r-md: 8px;
+    --r-lg: 12px;
+    --mono: ui-monospace, "JetBrains Mono", SFMono-Regular, Menlo, monospace;
+    background: var(--canvas);
+    color: var(--text);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Legacy component CSS lives in a layer so Tailwind utilities always win. Shrinks as files migrate to utilities. */
+@layer components {
+body { min-width: 320px; }
+a, button { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; }
+button:disabled { cursor: default; opacity: .55; }
+:focus-visible { outline: none; }
+:where(button, input, textarea, select, summary):focus-visible { background-color: var(--raised); }
+:where(button, summary):focus-visible { filter: brightness(1.25); }
+a:focus-visible { text-decoration: underline; text-underline-offset: 3px; }
+.brand-eyes {
+  --look-x: 2px;
+  --look-y: -1px;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  transform: rotate(-9deg);
+}
+.brand-eyes > span {
+  overflow: hidden;
+  width: 15px;
+  height: 18px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--text);
+}
+.brand-eyes > span:last-child { height: 16px; --look-x: 1px; --look-y: 1px; }
+.brand-eyes > span::after {
+  content: "";
+  width: 6px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--canvas);
+  transform: translate(var(--look-x), var(--look-y));
+}
+
+.avatar {
+  --eye: var(--mint);
+  --tilt: -10deg;
+  --look-x: 17%;
+  --look-y: 9%;
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 4%;
+  width: 38px;
+  aspect-ratio: 1;
+  transform: rotate(var(--tilt));
+}
+.avatar > span {
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  width: 47%;
+  height: 56%;
+  border-radius: 50%;
+  background: var(--eye);
+}
+.avatar > span:last-child { height: 65%; }
+.avatar > span::after {
+  content: "";
+  width: 46%;
+  height: 46%;
+  border-radius: 50%;
+  background: var(--canvas);
+  transform: translate(var(--look-x), var(--look-y));
+}
+.avatar > span:last-child::after { transform: translate(var(--look-x), calc(var(--look-y) + 18%)); }
+.avatar--research { --eye: var(--lavender); --tilt: 7deg; --look-x: -25%; --look-y: -18%; }
+.avatar--research > span { height: 70%; }
+.avatar--signals { --eye: var(--rose); --tilt: -19deg; --look-x: 29%; --look-y: -13%; }
+.avatar--signals > span:first-child { height: 44%; }
+.avatar--risk { --eye: var(--periwinkle); --tilt: 0deg; --look-x: -15%; --look-y: 25%; }
+.avatar--risk > span { height: 43%; }
+.avatar--risk > span:last-child { height: 48%; }
+.avatar--approvals { --eye: var(--lime); --tilt: 13deg; --look-x: 12%; --look-y: 24%; }
+.avatar--approvals > span:first-child { height: 70%; }
+.avatar--activity { --eye: var(--peach); --tilt: -4deg; --look-x: -20%; --look-y: -22%; }
+.avatar--activity > span:last-child { height: 44%; }
+
+[data-color="mint"] { --eye: var(--mint); }
+[data-color="lavender"] { --eye: var(--lavender); }
+[data-color="rose"] { --eye: var(--rose); }
+[data-color="periwinkle"] { --eye: var(--periwinkle); }
+[data-color="lime"] { --eye: var(--lime); }
+[data-color="peach"] { --eye: var(--peach); }
+
+
+
+@media (prefers-reduced-motion: no-preference) {
+  :is(.brand-eyes, .avatar) > span {
+    animation: eyes-blink 3.6s ease-in-out backwards;
+    animation-delay: var(--eye-delay, 0ms);
+  }
+  :is(.brand-eyes, .avatar) > span::after {
+    animation: eyes-glance 3.6s ease-in-out backwards;
+    animation-delay: var(--eye-delay, 0ms);
+    transition: translate 220ms ease-out;
+  }
+  .avatar--research, .avatar--approvals { --eye-delay: 220ms; }
+  .avatar--signals, .avatar--activity { --eye-delay: 460ms; }
+  .avatar--risk { --eye-delay: 680ms; }
+  :is(button, a):is(:hover, :focus-visible) :is(.brand-eyes, .avatar) > span::after {
+    translate: 26% -22%;
+  }
+  @keyframes eyes-blink {
+    0%, 41%, 49%, 100% { scale: 1; }
+    45% { scale: 1 .16; }
+  }
+  @keyframes eyes-glance {
+    0%, 12%, 100% { translate: 0; }
+    22%, 34% { translate: -34% -17%; }
+    52%, 75% { translate: 25% 15%; }
+  }
+  @keyframes preview-enter {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+
+
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes example-arrive {
+    from { opacity: 0; transform: translateY(9px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes example-bar-grow {
+    from { transform: scaleY(0); }
+    to { transform: scaleY(1); }
+  }
+}
+
+}
+
+
+

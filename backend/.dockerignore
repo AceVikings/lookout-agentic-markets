@@ -1,0 +1,10 @@
+*
+!lookout/
+!lookout/sandbox_entry.py
+!lookout/*.py
+!pyproject.toml
+!uv.lock
+!facilitator/
+!facilitator/package.json
+!facilitator/package-lock.json
+!facilitator/server.mjs

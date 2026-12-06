@@ -1,0 +1,52 @@
+{
+  "owner": "0xf9E2C0ffa869843609211FF06B849637B26e63eE",
+  "broadcaster": "0xEea5a862a5cFB620af77B6C712480e01aaDA369d",
+  "recovery": "0xd0Da501C868374787a5c9932d9e46D6bf4815eD6",
+  "chainId": 296,
+  "addresses": {
+    "EngineBlox": "0xb95e9af864d03499e8Baa3101856fD49b01B7738",
+    "GuardControllerDefinitions": "0x08acec91d64fAD639d0C97037d77E8b3Dc701289",
+    "RuntimeRBACDefinitions": "0xc4A691a9e6B2ba156415EF9d9DE51510FB9cC7c6",
+    "SecureOwnableDefinitions": "0xed09c4B2a7cF294e0e647B51d47bf559dA704D33",
+    "StagedAccount": "0xbbCbAFbDaB8109684a825Dd011fF72eE1E72c5fc",
+    "StagedAccountProxy": "0xA68812714E41d226977DDd4A266238621a6B05E8"
+  },
+  "receipts": {
+    "EngineBlox": {
+      "tx": "0xb24bcfcf967747196c37fc648e96e1076d401a7a55592d56c148ee914ce28dd1",
+      "gasUsed": 5364137
+    },
+    "GuardControllerDefinitions": {
+      "tx": "0x8f600af12b13d3726d18c6910d4309b57e0f56f7b3f736ccfb7d5999bb4468c4",
+      "gasUsed": 2425975
+    },
+    "RuntimeRBACDefinitions": {
+      "tx": "0x7d81721fc30229274501403962d02ccb9982624651f36890f6e1b54dc7dffe65",
+      "gasUsed": 1243843
+    },
+    "SecureOwnableDefinitions": {
+      "tx": "0x92d0f8fa1a7ef190fb161ff399a8ca028de8e8ae6bac1e46b334101799bd1b28",
+      "gasUsed": 2862832
+    },
+    "StagedAccount": {
+      "tx": "0x512257519ada217e388fe54964db489671b8397924f05115d5edc96ea3993d7b",
+      "gasUsed": 4658185
+    },
+    "StagedAccountProxy": {
+      "tx": "0x432b4675e71e13e86016e926c4511b1c73868b7cb5962efa4bd3c64902119b42",
+      "gasUsed": 252636
+    },
+    "initializeStage1": {
+      "tx": "0x5920e228fb0d4500d2371137309b1f6c3821ffbe4ec44f3944734a877c18adb4",
+      "gasUsed": 6546636
+    },
+    "initializeStage2": {
+      "tx": "0x5886368c06830f0ff44a917e8f4ea76c0fc8e2d9d4b19adb44cc752f6901dc37",
+      "gasUsed": 1248389
+    },
+    "initializeStage3": {
+      "tx": "0x1c333692e524bf011b27c0f566794686a7ddf40b2f6c65a2f9434713422aa74e",
+      "gasUsed": 8430662
+    }
+  }
+}

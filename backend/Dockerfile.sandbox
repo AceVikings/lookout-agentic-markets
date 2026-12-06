@@ -1,0 +1,5 @@
+FROM python:3.12-slim
+WORKDIR /agent
+COPY lookout/sandbox_entry.py ./sandbox_entry.py
+USER 65532:65532
+ENTRYPOINT ["python", "-I", "-B", "sandbox_entry.py"]

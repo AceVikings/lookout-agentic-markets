@@ -1,0 +1,31 @@
+# Local credentials, dependencies, and runtime state
+.env
+.env.*
+!.env.example
+.aws/
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+*.sqlite
+*.sqlite3
+*.sqlite3-*
+.DS_Store
+
+# Browser and test output
+.playwright-mcp/
+playwright-report/
+playwright/.auth/
+test-results/
+
+# Workspace notes and early prototypes
+/.agents/
+/.codex/
+/.context/
+/.project
+/.tokensave/
+/demo.md
+/plan.md
+/spec.md
+/prototype/
+.lookout/

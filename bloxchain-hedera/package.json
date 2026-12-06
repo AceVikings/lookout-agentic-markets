@@ -1,0 +1,16 @@
+{
+  "name": "bloxchain-hedera",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "node --env-file-if-exists=.env deploy.mjs",
+    "verify:local": "node deploy.mjs --local"
+  },
+  "dependencies": {
+    "@bloxchain/contracts": "2.0.0",
+    "@bloxchain/sdk": "2.0.2",
+    "ethers": "6.15.0",
+    "solc": "0.8.35",
+    "viem": "2.52.0"
+  }
+}

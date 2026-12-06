@@ -1,0 +1,20 @@
+[project]
+name = "lookout-backend"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "cryptography>=45,<52",
+    "fastapi>=0.115,<1",
+    "pydantic-settings>=2.7,<3",
+    "pyjwt[crypto]>=2.10,<3",
+    "sqlalchemy>=2.0,<3",
+    "psycopg[binary]>=3.2,<4",
+    "uvicorn>=0.34,<1",
+    "eth-abi>=5.2,<6",
+    "eth-utils>=5,<7",
+    "eth-hash[pycryptodome]>=0.7,<1",
+    "eth-keys>=0.6,<1",
+]
+
+[dependency-groups]
+dev = ["httpx>=0.28,<1", "pytest>=8,<10"]

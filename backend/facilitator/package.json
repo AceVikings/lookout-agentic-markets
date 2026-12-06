@@ -1,0 +1,9 @@
+{
+  "name": "lookout-x402-facilitator",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@x402/core": "2.33.0",
+    "@x402/hedera": "2.33.0"
+  }
+}

@@ -1,0 +1,1 @@
+{"action":"swap","observedBlock":43966542,"minimumSauceRaw":"54825465","reason":"The supplied quote of 55379257 raw SAUCE exceeds the 40000000 floor, and minimum output is at least 99% of that exact quote under the one-shot testnet policy; this is analysis only, not execution."}
