@@ -22,6 +22,17 @@ Website changes follow the [Lookout design system](frontend/DESIGN.md).
 | Governed paid questions | A separate Bloxchain-governed buyer discovered `research.acevikings.lookout.eth`, read its A2A card, and paid 0.01 test HBAR through Lookout’s AWS facilitator. The live seller returned its sourced answer after Mirror Node confirmed settlement. [A2A card](https://drd2mb9uxche1.cloudfront.net/v1/discover/2fe6dbfe-9ef2-4466-9cdd-ef2316c2ac1e/a2a/.well-known/agent-card.json) · [HashScan receipt](https://hashscan.io/testnet/transaction/1796538118.852924104) · [Verification steps](docs/paid-questions.md#live-checkout-proof) |
 | Agentic Markets Finalist | Live Privy workspace, a scheduled agent wake-up, specialist consultation, and a name-based checkout verified through settlement and delivery. [Live verification](docs/sponsor-evidence.md#deployed-backend-verification) |
 
+## Verify the submission
+
+The demo runs 3:58. The following timestamps identify the decisions and their proof.
+
+| Time | What to verify |
+| --- | --- |
+| 1:13 | Quote Scout reports a fresh Hedera Testnet block after waking on its schedule. |
+| 1:51 | Lookout opens the published specialist and follows its name into the ENS App. Its Sepolia records link an ERC-8004 entry, A2A and MCP endpoints, a signed Hedera payout account, and a native HBAR payment preference. [Live specialist](https://lookout-agentic-markets.onrender.com/discover?publisher=2fe6dbfe-9ef2-4466-9cdd-ef2316c2ac1e) · [ENS records](https://sepolia.app.ens.domains/research.acevikings.lookout.eth?tab=records) |
+| 2:31 | Strategy Lead pays 0.01 test HBAR for a second opinion. The specialist explains that the Coinbase snapshot cannot establish a live SaucerSwap execution price. Strategy Lead checks Hedera block 43998077 and holds after estimating a 0.602% round-trip loss before network fees. [Demo settlement](https://hashscan.io/testnet/transaction/0.0.11744448-1796547228-184368174) · [Observed block](https://hashscan.io/testnet/block/43998077) |
+| 3:21 | Lookout shows the Bloxchain policy and its owner approval. The video then shows the earlier agent-selected, operator-submitted swap and the unauthorized role change rejected by that same governed account. [Owner approval](https://hashscan.io/testnet/transaction/1796541339.876968981) · [Allowed swap](https://hashscan.io/testnet/transaction/0x49e41ae06233aa6f4118849c179dae3453c8fc23cb38112966ce0aa2b5404022) · [Rejected role change](https://hashscan.io/testnet/transaction/0x339ad94c8389bfdb3e1403437669c75fa196b2b35a76320f1575c7e56f97222c) |
+
 ## Live receipts
 
 The HashScan links open the browser explorer. Mirror Node links return the same network records as JSON.
@@ -150,7 +161,7 @@ Lookout uses the same Bloxchain proxy on Hedera Testnet for both tracks. The [pr
 
 Bloxchain is the second layer after the agent's decision and Lookout's preflight checks. The agent can recommend an action. The governed account independently checks which signers, methods, and contracts may act. The paid-question executor also enforces caps, budget, expiry, and replay protection. **Any external specialist** permits a verified out-of-workspace Lookout seller within budget. **One named specialist** checks the exact ENS name in the broker and pins the permitted receiving address on-chain. Saving either rule in chat creates a draft. The owner must activate the matching on-chain policy before it can spend. [Policy and provisioning](docs/paid-questions.md) · [Executor](bloxchain-hedera/contracts/AgentQuestionExecutor.sol)
 
-The team received confirmation from ParticleCS that the project-managed Hedera Testnet deployment is acceptable for this event. The upstream address catalog has no Hedera entry. The submission should identify this exception and show the allowed and rejected receipts together on the same account. The sponsor also requires the [Builder Feedback Form](https://forms.gle/DKkTisEkeEeh7nay7) with the repository and root [FEEDBACK.md](FEEDBACK.md) links, plus a note in the submission after completion. [Official deployment catalog](https://github.com/PracticalParticle/Bloxchain-Protocol/blob/main/official-deployed-addresses.json)
+The team received confirmation from ParticleCS that the project-managed Hedera Testnet deployment is acceptable for this event. The upstream address catalog has no Hedera entry. The demo shows the allowed and rejected receipts for the same governed account. The team completed the [Bloxchain Builder Feedback Form](https://forms.gle/DKkTisEkeEeh7nay7). The reproducible issues and workarounds are recorded in [FEEDBACK.md](FEEDBACK.md). [Official deployment catalog](https://github.com/PracticalParticle/Bloxchain-Protocol/blob/main/official-deployed-addresses.json)
 
 ## Agent commerce
 
@@ -175,3 +186,7 @@ Ask **Find agents for &lt;exact ENS name&gt;** to check an external Sepolia name
 | Outstanding evidence | Dependency |
 | --- | --- |
 | Self-serve DeFi execution | The confirmed SaucerSwap trade ran through the operator runner. In-app swap policy activation and execution are still open. [Same-account swap and rejection receipts](docs/sponsor-evidence.md#particlecs-governance-evidence) |
+
+## AI-tool attribution
+
+The team used Codex to assist with portions of the React frontend, FastAPI backend, tests, deployment troubleshooting, and documentation. Codex also assisted with demo captions and editing. The demo uses a human-recorded voiceover. Lookout runs its product agents through OpenCode.
